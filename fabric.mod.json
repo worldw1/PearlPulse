@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pearlpulse",
+  "version": "1.0.0",
+  "name": "PearlPulse",
+  "description": "Track pearl cooldown with a shrinking bar.",
+  "authors": [
+    "worldw1"
+  ],
+  "environment": "client",
+  "license": "All Rights Reserved",
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "entrypoints": {
+    "client": [
+      "dev.worldw1.pearlpulse.PearlPulse"
+    ]
+  },
+  "contact": {
+    "sources": "https://github.com/worldw1/PearlPulse"
+  },
+  "icon": "icon.png"
+}
