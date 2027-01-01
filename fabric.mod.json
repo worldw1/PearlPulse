@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "pearlpulse",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "PearlPulse",
   "description": "Track pearl cooldown with a shrinking bar.",
   "authors": [
