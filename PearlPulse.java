@@ -12,7 +12,15 @@ public final class PearlPulse implements ClientModInitializer {
       new Config("refill", "0", "width", "90", "hideReady", "1", "x", "8", "y", "52", "color", "0x89EBDA");
 
   public static int num(String key, int fallback) {
-    return C.number(key, fallback, -16777215, 16777215);
+    return switch (key) {
+      case "refill" -> C.number(key, fallback, 0, 1);
+      case "width" -> C.number(key, fallback, 1, 500);
+      case "hideReady" -> C.number(key, fallback, 0, 1);
+      case "x" -> C.number(key, fallback, 0, 16384);
+      case "y" -> C.number(key, fallback, 0, 16384);
+      case "color" -> C.number(key, fallback, 0, 16777215);
+      default -> fallback;
+    };
   }
 
   public void onInitializeClient() {
