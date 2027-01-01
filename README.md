@@ -7,7 +7,7 @@ Track pearl cooldown with a shrinking bar.
 ![Animated illustration](preview.gif)
 
 ## Installation
-Download [PearlPulse-1.0.0.jar](https://github.com/worldw1/PearlPulse/releases/latest) and place it alongside Fabric API in your mods folder. Requires Minecraft Java 1.21.11, Fabric Loader 0.18.4+ and Java 21.
+Download [PearlPulse-1.1.0.jar](https://github.com/worldw1/PearlPulse/releases/latest) and place it alongside Fabric API in your mods folder. Requires Minecraft Java 1.21.11, Fabric Loader 0.18.4+ and Java 21.
 
 ## New in 1.1.0
 Fill the cooldown bar as the pearl recovers. Existing installations can add the line below manually. Use true or false for switches, decimal numbers for counts and 0xRRGGBB for colours.
